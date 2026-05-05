@@ -1,0 +1,10 @@
+{
+  "tasks": [
+    {
+      "id": 971967076342304769,
+      "job_id": "3d792e35-e3c4-4d87-9e3a-31847c6cd344",
+      "query": "REPLICATE [terranw].[test]",
+      "is_active": true
+    }
+  ]
+}

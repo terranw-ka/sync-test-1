@@ -1,0 +1,24 @@
+{
+  "id": "8d7abe19-d83d-4187-be2d-348e3d1485ed",
+  "display_name": "cdata_oracleoci_1",
+  "name": "cdata_oracleoci_1",
+  "connector": {
+    "name": "CData Oracle",
+    "version": "latest"
+  },
+  "properties": {
+    "Server": "192.168.1.106",
+    "Password": "SECURE:Sx0k4jnzTpvCSgXs7jh4Hj85fIeNk24WHVGp2v0JYCHPe3c9nX/5QyAzwGD4wI9gnD+oO1R0rDg=",
+    "NativeFolder": "C:\\Dev\\apps\\Release\\AppData\\sync\\libs\\oracleoci\\9539\\x64",
+    "ServiceName": "ORCL",
+    "ConnectionType": "Server",
+    "User": "system"
+  },
+  "labels": [],
+  "settings": {
+    "verbosity": 2,
+    "use_cdata_callback_url": 0,
+    "metadata_refresh_interval": 3600,
+    "use_sync_proxy": 1
+  }
+}
